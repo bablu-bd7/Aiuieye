@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS",
+  "description": "Android Jetpack Compose UI port of the ITACHI spatial cockpit, controls, settings, and companion views (Phase 1, UI only).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

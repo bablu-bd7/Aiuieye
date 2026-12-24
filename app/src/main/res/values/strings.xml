@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="brand_cockpit_header">JARVIS</string>
+    <string name="mode_ui_only_notice">Phase 1 UI shell — simulated data, no backend connected.</string>
+    <string name="typing_placeholder">Type what you need. Enter sends it, Esc closes.</string>
+    <string name="cd_jarvis_oculus">JARVIS central oculus indicator</string>
+    <string name="cd_close_panel">Close panel</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_open_companion">Open companion view</string>
+    <string name="cd_toggle_deep_focus">Toggle deep focus eye</string>
+    <string name="cd_toggle_hud">Toggle cockpit HUD</string>
+    <string name="cd_open_controls">Open review controls</string>
+    <string name="toni_accessibility_description">Allows TONI to read visible screen elements and perform user-requested taps, scrolling, typing, and navigation with confirmation before sensitive actions.</string>
+    <string name="accessibility_service_desc">Allows TONI to automate apps, WhatsApp messages/calls, YouTube controls, gestures, and on-screen navigation when requested by you.</string>
+</resources>
